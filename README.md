@@ -17,6 +17,7 @@ This is a CSS practice project. The effect gives long pages depth without a Java
 - Parallax made with CSS only
 - The effect is off for people who ask their device for less motion
 - A short guide and packing list for each sport, saved in the browser
+- Your own things can be added to every list
 - Layout for phones
 
 ## Built with

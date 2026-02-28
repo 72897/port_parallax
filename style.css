@@ -137,3 +137,26 @@ h3 {
     transform: none;
   }
 }
+
+.text button {
+  margin-left: 0.6rem;
+  padding: 0.4rem 0.8rem;
+  border: 0;
+  border-radius: 6px;
+  background: #ff9f1c;
+  color: #222;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.own {
+  margin-top: 0.8rem;
+}
+
+.own input {
+  max-width: 60%;
+  padding: 0.4rem 0.6rem;
+  border: 0;
+  border-radius: 6px;
+  font-size: 1rem;
+}
