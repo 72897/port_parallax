@@ -160,3 +160,13 @@ h3 {
   border-radius: 6px;
   font-size: 1rem;
 }
+
+.when {
+  display: block;
+  margin-top: 0.8rem;
+}
+
+.when input {
+  padding: 0.3rem;
+  font-size: 1rem;
+}

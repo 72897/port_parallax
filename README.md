@@ -18,6 +18,7 @@ This is a CSS practice project. The effect gives long pages depth without a Java
 - The effect is off for people who ask their device for less motion
 - A short guide and packing list for each sport, saved in the browser
 - Your own things can be added to every list
+- A countdown to the date of the trip
 - Layout for phones
 
 ## Built with

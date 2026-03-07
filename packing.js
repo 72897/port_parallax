@@ -59,6 +59,20 @@ for (const list of document.querySelectorAll(".packing")) {
     show();
   });
   form.append(field, add, again);
+
+  const when = document.createElement("label");
+  when.className = "when";
+  const date = document.createElement("input");
+  date.type = "date";
+  date.value = state.date;
+  const left = document.createElement("span");
+  left.textContent = countdown(state.date);
+  date.addEventListener("change", () => {
+    state.date = date.value;
+    left.textContent = countdown(state.date);
+    save();
+  });
+  when.append("Date of the trip ", date, " ", left);
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     const name = field.value.replace(/\s+/g, " ").trim();
@@ -72,7 +86,7 @@ for (const list of document.querySelectorAll(".packing")) {
     save();
     show();
   });
-  list.nextElementSibling.after(form);
+  list.nextElementSibling.after(form, when);
 
   boxes().forEach((box) => (box.checked = state.packed.includes(nameOf(box))));
   list.addEventListener("change", () => {

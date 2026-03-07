@@ -29,3 +29,12 @@ test("the number of own items is limited", () => {
   for (let i = 0; i < lists.MAX_OWN; i++) assert.equal(lists.addOwn(state, `Item ${i}`, []), "");
   assert.match(lists.addOwn(state, "One more", []), /up to 20/);
 });
+
+test("the countdown uses calendar days", () => {
+  const evening = new Date(2026, 2, 28, 23, 30);
+  assert.equal(lists.countdown("2026-03-29", evening), "1 day to go.");
+  assert.equal(lists.countdown("2026-04-04", evening), "7 days to go.");
+  assert.equal(lists.countdown("2026-03-28", evening), "Today is the day!");
+  assert.equal(lists.countdown("2026-03-01", evening), "This trip is over.");
+  assert.equal(lists.countdown("", evening), "");
+});

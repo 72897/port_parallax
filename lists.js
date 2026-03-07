@@ -28,4 +28,14 @@ function progress(names, packed) {
   return done === names.length ? "All packed. Have a good trip!" : `${done} of ${names.length} packed`;
 }
 
-if (typeof module !== "undefined") module.exports = { MAX_OWN, MAX_LENGTH, readList, addOwn, progress };
+/** Whole calendar days from today, so a trip tomorrow morning is always "1 day". */
+function countdown(date, now = new Date()) {
+  if (!date) return "";
+  const [year, month, day] = date.split("-").map(Number);
+  const days = Math.round((Date.UTC(year, month - 1, day) - Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000);
+  if (days < 0) return "This trip is over.";
+  if (days === 0) return "Today is the day!";
+  return `${days} ${days === 1 ? "day" : "days"} to go.`;
+}
+
+if (typeof module !== "undefined") module.exports = { MAX_OWN, MAX_LENGTH, readList, addOwn, progress, countdown };
