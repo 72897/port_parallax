@@ -43,28 +43,28 @@ h1 {
   position: absolute;
   top: 3rem;
   letter-spacing: 4px;
-  font-size: 7rem;
+  font-size: clamp(2.6rem, 11vw, 7rem);
   color: white;
   text-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
   margin: 0;
 }
 
-section {
+main {
   background: rgb(45, 45, 45);
   color: #fff;
   padding: 5rem 0px;
 }
 
 .secHeading {
-  font-size: 5rem;
-  padding: 0px 10rem;
+  font-size: clamp(2.2rem, 7vw, 5rem);
+  padding: 0 clamp(1.25rem, 10vw, 8rem);
 }
 
 .text {
   font-size: 1.25rem;
-  padding: 0 8rem;
-  margin: 5rem 0;
-  /* background: rgb(45, 45, 45); */
+  padding: 0 clamp(1.25rem, 10vw, 8rem);
+  margin: 4rem 0;
+  line-height: 1.7;
 }
 
 .bg1 {
@@ -93,10 +93,47 @@ section {
   padding: 0.5rem 2.5rem;
   top: 50%;
   left: 50%;
-  transform: translateX(-50px) translateX(-50px);
+  transform: translate(-50%, -50%);
   color: black;
-  font-size: 3.5rem;
-  font-weight: 600px;
+  width: max-content;
+  max-width: 90%;
+  text-align: center;
+  font-size: clamp(1.6rem, 6vw, 3.5rem);
   border-radius: 10px;
   border: 2px solid #000;
+}
+
+h3 {
+  margin: 2rem 0 0.5rem;
+}
+
+.packing {
+  list-style: none;
+}
+
+.packing label {
+  display: inline-block;
+  padding: 0.3rem 0;
+  cursor: pointer;
+}
+
+.packing input {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-right: 0.6rem;
+  accent-color: #ff9f1c;
+}
+
+/* iOS does not support fixed backgrounds, and some people get dizzy from the effect */
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .bg {
+    background-attachment: scroll;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .background,
+  .foreground {
+    transform: none;
+  }
 }
