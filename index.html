@@ -3,108 +3,75 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Parallax Website</title>
+    <meta name="description" content="Three outdoor trips on a page with a CSS parallax effect." />
+    <title>Adventure</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <div class="wrapper">
-      <div class="container">
-        <img src="./background.png" class="background" />
-        <img src="./foreground.png" class="foreground" />
+      <header class="container">
+        <img src="./background.png" class="background" alt="" />
+        <img src="./foreground.png" class="foreground" alt="A hiker looking at snowy mountains" />
         <h1>ADVENTURE</h1>
-      </div>
+      </header>
 
-      <section>
+      <main>
         <h2 class="secHeading">Adventure Time</h2>
         <p class="text">
-          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui
-          necessitatibus commodi alias? Veritatis, eligendi nisi. Amet
-          exercitationem, recusandae dolore corrupti laborum aperiam repellendus
-          natus voluptatem quam atque aliquam beatae. Odit deserunt nisi optio
-          eveniet? Aliquam possimus molestiae, ullam illum accusamus autem
-          accusantium! Voluptate laboriosam eum saepe ex veritatis est? Numquam
-          eaque autem labore provident dolorum, velit omnis mollitia eos
-          adipisci!
-          <br />
-          <br />
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad, itaque
-          hic tempore rem eveniet sed repudiandae molestiae magnam aut quod
-          consequatur, harum, totam beatae fugiat ipsam? Explicabo, blanditiis
-          quod similique fugiat fugit ea expedita deleniti doloribus, delectus
-          perferendis, tempore amet maiores libero sapiente voluptatem
-          reprehenderit? Illum alias commodi cupiditate corporis mollitia ab
-          quaerat, ipsum est excepturi vitae a sunt optio.
+          Three ways to spend a weekend outside: on two wheels, in the air and on
+          the water. Each part tells you where to begin and what to pack. Tick
+          things off as you go, the page remembers your list.
         </p>
 
         <div class="bg bg1">
           <h2 class="desc">BIKING</h2>
         </div>
-        <p class="text">
-          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui
-          necessitatibus commodi alias? Veritatis, eligendi nisi. Amet
-          exercitationem, recusandae dolore corrupti laborum aperiam repellendus
-          natus voluptatem quam atque aliquam beatae. Odit deserunt nisi optio
-          eveniet? Aliquam possimus molestiae, ullam illum accusamus autem
-          accusantium! Voluptate laboriosam eum saepe ex veritatis est? Numquam
-          eaque autem labore provident dolorum, velit omnis mollitia eos
-          adipisci!
-          <br />
-          <br />
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad, itaque
-          hic tempore rem eveniet sed repudiandae molestiae magnam aut quod
-          consequatur, harum, totam beatae fugiat ipsam? Explicabo, blanditiis
-          quod similique fugiat fugit ea expedita deleniti doloribus, delectus
-          perferendis, tempore amet maiores libero sapiente voluptatem
-          reprehenderit? Illum alias commodi cupiditate corporis mollitia ab
-          quaerat, ipsum est excepturi vitae a sunt optio.
-        </p>
+        <div class="text">
+          <p>Start on wide forest tracks before you try a steep trail. Check brakes and tyres every morning, and let the bike roll on loose ground instead of braking hard. The high passes of Ladakh are usually open from June to September.</p>
+          <h3>What to pack</h3>
+          <ul class="packing" data-trip="biking">
+            <li><label><input type="checkbox" /> Helmet</label></li>
+            <li><label><input type="checkbox" /> Gloves</label></li>
+            <li><label><input type="checkbox" /> Spare tube and pump</label></li>
+            <li><label><input type="checkbox" /> Two litres of water</label></li>
+            <li><label><input type="checkbox" /> Rain jacket</label></li>
+          </ul>
+          <p class="packed" role="status"></p>
+        </div>
 
         <div class="bg bg2">
           <h2 class="desc">PARA GLIDING</h2>
         </div>
-        <p class="text">
-          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui
-          necessitatibus commodi alias? Veritatis, eligendi nisi. Amet
-          exercitationem, recusandae dolore corrupti laborum aperiam repellendus
-          natus voluptatem quam atque aliquam beatae. Odit deserunt nisi optio
-          eveniet? Aliquam possimus molestiae, ullam illum accusamus autem
-          accusantium! Voluptate laboriosam eum saepe ex veritatis est? Numquam
-          eaque autem labore provident dolorum, velit omnis mollitia eos
-          adipisci!
-          <br />
-          <br />
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad, itaque
-          hic tempore rem eveniet sed repudiandae molestiae magnam aut quod
-          consequatur, harum, totam beatae fugiat ipsam? Explicabo, blanditiis
-          quod similique fugiat fugit ea expedita deleniti doloribus, delectus
-          perferendis, tempore amet maiores libero sapiente voluptatem
-          reprehenderit? Illum alias commodi cupiditate corporis mollitia ab
-          quaerat, ipsum est excepturi vitae a sunt optio.
-        </p>
+        <div class="text">
+          <p>Your first flights are tandem flights with a pilot, so you only need good shoes and calm weather. Bir Billing in Himachal is the best known place in India, with the steadiest wind from October to November and from March to May.</p>
+          <h3>What to pack</h3>
+          <ul class="packing" data-trip="gliding">
+            <li><label><input type="checkbox" /> Closed shoes with grip</label></li>
+            <li><label><input type="checkbox" /> Windproof jacket</label></li>
+            <li><label><input type="checkbox" /> Sunglasses</label></li>
+            <li><label><input type="checkbox" /> Photo ID</label></li>
+            <li><label><input type="checkbox" /> Sun cream</label></li>
+          </ul>
+          <p class="packed" role="status"></p>
+        </div>
 
         <div class="bg bg3">
           <h2 class="desc">SURFING</h2>
         </div>
-        <p class="text">
-          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui
-          necessitatibus commodi alias? Veritatis, eligendi nisi. Amet
-          exercitationem, recusandae dolore corrupti laborum aperiam repellendus
-          natus voluptatem quam atque aliquam beatae. Odit deserunt nisi optio
-          eveniet? Aliquam possimus molestiae, ullam illum accusamus autem
-          accusantium! Voluptate laboriosam eum saepe ex veritatis est? Numquam
-          eaque autem labore provident dolorum, velit omnis mollitia eos
-          adipisci!
-          <br />
-          <br />
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad, itaque
-          hic tempore rem eveniet sed repudiandae molestiae magnam aut quod
-          consequatur, harum, totam beatae fugiat ipsam? Explicabo, blanditiis
-          quod similique fugiat fugit ea expedita deleniti doloribus, delectus
-          perferendis, tempore amet maiores libero sapiente voluptatem
-          reprehenderit? Illum alias commodi cupiditate corporis mollitia ab
-          quaerat, ipsum est excepturi vitae a sunt optio.
-        </p>
-      </section>
+        <div class="text">
+          <p>Long, soft boards and small waves make the first day easier. Practise standing up on the sand, then stay where you can touch the ground. Mulki in Karnataka and Kovalam near Chennai have surf schools for beginners.</p>
+          <h3>What to pack</h3>
+          <ul class="packing" data-trip="surfing">
+            <li><label><input type="checkbox" /> Swimwear</label></li>
+            <li><label><input type="checkbox" /> Rash guard</label></li>
+            <li><label><input type="checkbox" /> Waterproof sun cream</label></li>
+            <li><label><input type="checkbox" /> Towel</label></li>
+            <li><label><input type="checkbox" /> Dry clothes</label></li>
+          </ul>
+          <p class="packed" role="status"></p>
+        </div>
+      </main>
     </div>
+    <script src="./packing.js"></script>
   </body>
 </html>
