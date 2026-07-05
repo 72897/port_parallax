@@ -1,23 +1,38 @@
-Parallax Website Project
-This is a parallax scrolling website created by Kunal Singh using HTML and CSS. The website features a captivating scrolling effect that adds depth and dimension to the user experience.
+# Outdoor parallax page
 
-Features
-Parallax Scrolling Effect: Delivers an immersive browsing experience by moving background elements at different speeds as the user scrolls.
-Responsive Design: Ensures the website looks great and functions properly across various devices and screen sizes.
-HTML Structure: Organizes content using semantic HTML tags for improved accessibility and SEO.
-CSS Styling: Utilizes CSS for layout, design, and animation to enhance visual appeal.
-Technologies Used
-HTML: Provides the structure and content of the website.
-CSS: Styles the website elements, including layout, colors, fonts, and animations.
-Usage
-Clone the repository to your local machine:
+A scrolling page about biking, paragliding and surfing, with packing lists that remember what you ticked.
 
-bash
-Copy code
+## The problem it solves
+
+This is a CSS practice project. The effect gives long pages depth without a JavaScript library, and the packing lists answer a small real question: what do I need to bring?
+
+**What users run into**
+
+- Parallax effects often need a heavy library and make scrolling slow
+- Moving backgrounds make some people feel sick
+- Things are left at home when the list is only in your head
+
+## Features
+
+- Parallax made with CSS only
+- The effect is off for people who ask their device for less motion
+- A short guide and packing list for each sport, saved in the browser
+- Layout for phones
+
+## Built with
+
+- HTML, CSS and a little JavaScript
+
+## Run it locally
+
+```bash
 git clone https://github.com/72897/port_parallax.git
-Open the index.html file in your web browser.
+cd port_parallax
+npx serve .
+```
 
-Scroll through the website to experience the parallax effect.
+Then open the address it prints. There is nothing to install or build.
 
-About the Author
-Kunal Singh is a passionate web developer who loves creating engaging and interactive web experiences. 
+## Author
+
+Kunal Singh, [github.com/72897](https://github.com/72897)
