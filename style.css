@@ -170,3 +170,31 @@ h3 {
   padding: 0.3rem;
   font-size: 1rem;
 }
+
+@media print {
+  .wrapper {
+    height: auto;
+    overflow: visible;
+    perspective: none;
+  }
+
+  .container,
+  .bg,
+  .own,
+  .when,
+  .packing button,
+  main > .text:first-of-type {
+    display: none;
+  }
+
+  main {
+    padding: 0;
+    background: white;
+    color: black;
+  }
+
+  .text {
+    margin: 1rem 0;
+    break-inside: avoid;
+  }
+}
