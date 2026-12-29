@@ -25,15 +25,11 @@ This is a CSS practice project. The effect gives long pages depth without a Java
 
 - HTML, CSS and a little JavaScript
 
-## Run it locally
+## How to run it
 
-```bash
-git clone https://github.com/72897/port_parallax.git
-cd port_parallax
-npx serve .
-```
+1. On this page, click the green **Code** button, then **Download ZIP**. Extract the ZIP file.
 
-Then open the address it prints. There is nothing to install or build.
+2. Open the extracted folder and double-click `index.html`. It opens in your browser. Nothing has to be installed.
 
 ## Author
 
